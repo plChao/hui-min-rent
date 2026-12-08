@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>惠民街 84 巷｜看房須知</title>
+<meta name="description" content="新竹市東區惠民街 84 巷的看房與租屋須知：電費計算、公共設施、網路、垃圾車時間、機車停放與住宿規範。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday, friendly and clear: a landlord's sheet for people touring the rooms
+   IDEA   the building's own cross-section, like the floor directory by the stairs
+   PICTURE a drawn 5-floor walk-up, floors 3–5 labelled with meters, washer and water dispenser
+   COLOUR white ground, cobalt blue facade and headings, warm tile beige, tangerine for house rules
+   TYPE   Noto Sans TC 900 for titles, 400/500 for text
+   LAYOUT laptop: title + key facts left, building right; phone: title, building, facts, then sections */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#10131c);
+--ink:light-dark(#141821,#eef0f5);
+--soft:light-dark(#5a6170,#a8afbf);
+--blue:light-dark(#2346d8,#7d97ff);
+--blueBg:light-dark(#eef2ff,#182036);
+--tile:light-dark(#efe7da,#2a2620);
+--tileInk:light-dark(#3d3426,#e9dfcf);
+--line:light-dark(#dfe3ec,#2a3042);
+--warn:light-dark(#e2531b,#ff8a5c);
+--warnBg:light-dark(#fff1ea,#33201a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{background:var(--blueBg);border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:clamp(28px,5vw,56px)}
+.addr{margin:0 0 6px;color:var(--soft);font-weight:500}
+h1{margin:0;font-size:clamp(32px,5vw,48px);line-height:1.1;font-weight:900;letter-spacing:-.01em;text-wrap:balance}
+.lead{margin:14px 0 22px;color:var(--soft);max-width:34em}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.facts b{display:block;font-size:22px;line-height:1.2;color:var(--blue);white-space:nowrap}
+.facts span{font-size:14px;color:var(--soft)}
+.bld{width:100%;max-width:420px;justify-self:center;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-size:15px;padding:8px 12px;border-radius:999px;min-height:40px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--blueBg);color:var(--blue);outline:none}
+section{padding-block:clamp(28px,4vw,48px);border-bottom:1px solid var(--line)}
+h2{margin:0 0 6px;font-size:clamp(24px,3.2vw,30px);line-height:1.25;font-weight:900;text-wrap:balance}
+.sub{margin:0 0 20px;color:var(--soft)}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:0;max-width:820px}
+.list>li{position:relative;padding:14px 0 14px 22px;border-top:1px solid var(--line)}
+.list>li:last-child{border-bottom:1px solid var(--line)}
+.list>li::before{content:"";position:absolute;left:0;top:25px;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.list b{display:block;font-size:18px;line-height:1.4;margin-bottom:2px}
+.list ul{margin:8px 0 0;padding-left:1.2em}
+.list ul li{margin:4px 0}
+.trash{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;max-width:900px}
+.tcard{border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.tcard p{margin:0}
+.tcard.soft{background:var(--tile);color:var(--tileInk);border-color:transparent;display:grid;gap:8px;align-content:start}
+.tlabel{font-size:14px;color:var(--soft)}
+.where{font-size:22px;font-weight:900;margin-bottom:14px!important}
+.times{display:flex;flex-wrap:wrap;gap:8px 18px;margin:2px 0 14px}
+.time{font-size:clamp(34px,6vw,46px);font-weight:900;line-height:1;color:var(--blue);font-variant-numeric:tabular-nums}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:0;padding:0;list-style:none}
+.days li{text-align:center;border-radius:10px;padding:8px 0;font-weight:700;background:var(--blueBg);color:var(--blue)}
+.days li.off{background:transparent;border:1px dashed var(--line);color:var(--soft);font-weight:400}
+.dnote{font-size:14px;color:var(--soft);margin-top:8px!important}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:14px;padding:4px 14px;max-width:900px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft);font-weight:500;white-space:nowrap}
+.tbl tr:last-child td{border-bottom:0}
+td.n{white-space:nowrap;font-weight:700}
+td:last-child{white-space:nowrap}
+.rm{font-size:14px;font-weight:500;color:var(--soft)}
+footer{padding-block:28px 40px;color:var(--soft);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.bld{max-width:320px;order:-1}}
+@media(max-width:600px){body{font-size:16px}table{font-size:15px}th,td{padding:10px 6px}td:last-child{white-space:normal}.facts b{font-size:19px}.list>li{padding-left:16px}}
+@media(prefers-reduced-motion:no-preference){.win-lit{animation:glow 3s ease-in-out infinite alternate}@keyframes glow{from{opacity:.55}to{opacity:1}}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <div>
+      <p class="addr">新竹市東區 惠民街 84 巷</p>
+      <h1>看房須知：費用、垃圾車與注意事項</h1>
+      <p class="lead">歡迎來看房！大家最常問的事情都整理在這裡，有任何問題都歡迎直接問我們。</p>
+      <ul class="facts">
+        <li><b>一度 5 元</b><span>電費，每兩個月收一次</span></li>
+        <li><b>含在房租</b><span>水費、網路費</span></li>
+        <li><b>14:11・19:07</b><span>垃圾車，民治街 4 巷口</span></li>
+        <li><b>晚上 11 點前</b><span>訪客離開的時間</span></li>
+      </ul>
+    </div>
+    <svg class="bld" viewBox="0 0 400 440" role="img" aria-label="大樓剖面圖：3 樓有電表，4 樓有 4A-1、4A-2 與飲水機，5 樓有洗衣機，1 樓可停機車">
+      <defs>
+        <pattern id="tiles" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="var(--tile)"/>
+          <path d="M0 7.5H14M7 0V7.5" stroke="var(--line)" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect x="20" y="420" width="360" height="12" rx="3" fill="var(--line)"/>
+      <rect x="70" y="40" width="260" height="380" fill="url(#tiles)" stroke="var(--tileInk)" stroke-width="2"/>
+      <rect x="62" y="30" width="276" height="14" rx="2" fill="var(--blue)"/>
+      <g fill="none" stroke="var(--tileInk)" stroke-width="1.5" opacity=".5">
+        <path d="M70 116H330M70 192H330M70 268H330M70 344H330"/>
+      </g>
+      <g font-family="Noto Sans TC, sans-serif" font-weight="900" font-size="18" fill="var(--tileInk)">
+        <text x="82" y="86">5F</text><text x="82" y="162">4F</text><text x="82" y="238">3F</text><text x="82" y="314">2F</text><text x="82" y="390">1F</text>
+      </g>
+      <!-- 5F washer -->
+      <rect x="130" y="58" width="44" height="50" rx="5" fill="var(--bg)" stroke="var(--blue)" stroke-width="2.5"/>
+      <circle cx="152" cy="87" r="13" fill="var(--blueBg)" stroke="var(--blue)" stroke-width="2.5"/>
+      <rect x="136" y="63" width="14" height="5" rx="2" fill="var(--blue)"/>
+      <text x="186" y="90" font-size="16" font-weight="700" fill="var(--tileInk)" font-family="Noto Sans TC, sans-serif">共用洗衣機</text>
+      <!-- 4F rooms + dispenser -->
+      <rect x="128" y="128" width="56" height="52" rx="4" fill="var(--blueBg)" stroke="var(--blue)" stroke-width="2"/>
+      <text x="156" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="var(--blue)" font-family="Noto Sans TC, sans-serif">4A-1</text>
+      <rect x="190" y="128" width="56" height="52" rx="4" fill="var(--blueBg)" stroke="var(--blue)" stroke-width="2"/>
+      <text x="218" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="var(--blue)" font-family="Noto Sans TC, sans-serif">4A-2</text>
+      <rect x="264" y="132" width="24" height="48" rx="4" fill="var(--bg)" stroke="var(--blue)" stroke-width="2.5"/>
+      <rect x="268" y="124" width="16" height="12" rx="4" fill="var(--blue)"/>
+      <circle cx="276" cy="152" r="3" fill="var(--warn)"/>
+      <text x="294" y="164" font-size="13" font-weight="700" fill="var(--tileInk)" font-family="Noto Sans TC, sans-serif">飲水機</text>
+      <!-- 3F meter -->
+      <rect x="130" y="206" width="40" height="52" rx="4" fill="var(--bg)" stroke="var(--blue)" stroke-width="2.5"/>
+      <rect x="137" y="214" width="26" height="12" rx="2" fill="var(--blue)"/>
+      <circle cx="150" cy="243" r="8" fill="none" stroke="var(--blue)" stroke-width="2"/>
+      <text x="182" y="240" font-size="16" font-weight="700" fill="var(--tileInk)" font-family="Noto Sans TC, sans-serif">電表 一度 5 元</text>
+      <!-- 2F windows -->
+      <g fill="var(--bg)" stroke="var(--tileInk)" stroke-width="1.5">
+        <rect class="win-lit" x="140" y="286" width="46" height="40" rx="3" fill="#ffd66b"/>
+        <rect x="214" y="286" width="46" height="40" rx="3"/>
+      </g>
+      <!-- 1F gate + scooters -->
+      <rect x="128" y="360" width="64" height="60" fill="var(--blueBg)" stroke="var(--blue)" stroke-width="2"/>
+      <path d="M160 360V420" stroke="var(--blue)" stroke-width="2"/>
+      <g id="scooter" fill="var(--blue)">
+        <circle cx="236" cy="410" r="8"/><circle cx="274" cy="410" r="8"/>
+        <path d="M230 404h40l-6-16h-12l-4 10h-16z"/>
+        <rect x="262" y="380" width="4" height="12"/>
+      </g>
+      <use href="#scooter" x="56" y="0" opacity=".55"/>
+    </svg>
+  </div>
+</header>
+
+<nav aria-label="頁面目錄">
+  <div class="wrap">
+    <a href="#cost">費用</a><a href="#trash">垃圾車</a><a href="#notes">注意事項</a>
+  </div>
+</nav>
+
+<main>
+  <section id="cost">
+    <div class="wrap">
+      <h2>所有費用一次看</h2>
+      <p class="sub">以下是所有費用的列表，沒有其他隱藏費用。</p>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>項目</th><th>怎麼算</th><th>多久收一次</th></tr></thead>
+          <tbody>
+            <tr><td class="n">水費</td><td>已包含在房租裡，不用另外付</td><td>—</td></tr>
+            <tr><td class="n">網路費</td><td>已包含在房租裡，不用另外付</td><td>—</td></tr>
+            <tr><td class="n">電費<br><span class="rm">3 樓、5 樓</span></td><td>看自己房間的電表，一度 5 元</td><td>每兩個月一次</td></tr>
+            <tr><td class="n">電費<br><span class="rm">4A-1、4A-2</span></td><td>自己房間的電表，加上 4B 電表的一半，一度 5 元。4B 是 4 樓公共空間的用電，兩間平分</td><td>每兩個月一次</td></tr>
+            <tr><td class="n">電燈</td><td>燈泡壞了，要麻煩自己買來更換</td><td>壞了再換</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="trash">
+    <div class="wrap">
+      <h2>垃圾車</h2>
+      <p class="sub">一般垃圾和資源回收是同一台車、同一個時間。</p>
+      <div class="trash">
+        <div class="tcard">
+          <p class="tlabel">地點</p>
+          <p class="where">民治街 4 巷口</p>
+          <p class="tlabel">時間（選一個方便的就好）</p>
+          <div class="times"><span class="time">14:11</span><span class="time">19:07</span></div>
+          <ul class="days" aria-label="收運日">
+            <li>一</li><li>二</li><li class="off">三</li><li>四</li><li>五</li><li>六</li><li class="off">日</li>
+          </ul>
+          <p class="dnote">週三、週日休息</p>
+        </div>
+        <div class="tcard soft">
+          <p><b>小提醒</b></p>
+          <p>垃圾車是沿街收，停留時間比較短，建議提早幾分鐘到巷口等。</p>
+          <p>表定時間可能前後差幾分鐘，可以用<a href="https://7966.hccg.gov.tw/WEB/" rel="noopener">新竹市清運車便民查詢網</a>看車子現在到哪裡。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <h2>注意事項</h2>
+      <p class="sub">住起來舒服，靠大家一起維持。</p>
+      <ul class="list">
+        <li><b>共用設備</b>5 樓的洗衣機和 4 樓的飲水機，大家都可以使用，用完麻煩保持乾淨。</li>
+        <li><b>網路</b>房間是有線網路，平均每人大約 30 Mbps，目前沒辦法再升級。筆電如果沒有網路孔，可以準備一個轉接頭。</li>
+        <li><b>包裹</b>大樓沒有管理員，包裹請自己留意收取，也可以寄到便利商店取貨。</li>
+        <li><b>機車</b>可以停在樓下，位置很充足，請照著地上的格子停放。</li>
+        <li><b>訪客</b>朋友來玩沒問題，為了讓大家好好休息，請在晚上 11 點前離開，也請不要讓訪客過夜。</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">新竹市東區惠民街 84 巷・看房須知</div>
+</footer>
+
+</body>
+</html>
